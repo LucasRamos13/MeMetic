@@ -1,0 +1,15 @@
+[package]
+name = "memetic-engines"
+description = "Game-engine aware value access: Python/Ren'Py objects, V8 Smis, Godot Variants, GameMaker RValues, Lua TValues"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+memetic-core.workspace = true
+memetic-binfmt.workspace = true
+memetic-ptr.workspace = true
+memetic-scan.workspace = true
+
+[target.'cfg(target_os = "linux")'.dev-dependencies]
+memetic-os-linux.workspace = true

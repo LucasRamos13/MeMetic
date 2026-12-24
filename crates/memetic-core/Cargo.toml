@@ -1,0 +1,9 @@
+[package]
+name = "memetic-core"
+description = "OS-independent types and traits for MeMetic"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+thiserror.workspace = true

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>MeMetic</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#312e81"/>
+      <stop offset="1" stop-color="#0b1f2e"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e293b"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="lens" cx="0.4" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.06"/>
+    </radialGradient>
+  </defs>
+
+  <!-- tile -->
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)"/>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="4"/>
+
+  <!-- chip pins -->
+  <g fill="#5eead4">
+    <rect x="76" y="36" width="12" height="22" rx="4"/><rect x="104" y="36" width="12" height="22" rx="4"/>
+    <rect x="132" y="36" width="12" height="22" rx="4"/><rect x="160" y="36" width="12" height="22" rx="4"/>
+    <rect x="76" y="186" width="12" height="22" rx="4"/><rect x="104" y="186" width="12" height="22" rx="4"/>
+    <rect x="36" y="76" width="22" height="12" rx="4"/><rect x="36" y="104" width="22" height="12" rx="4"/>
+    <rect x="36" y="132" width="22" height="12" rx="4"/><rect x="36" y="160" width="22" height="12" rx="4"/>
+    <rect x="186" y="76" width="22" height="12" rx="4"/><rect x="186" y="104" width="22" height="12" rx="4"/>
+  </g>
+
+  <!-- chip body -->
+  <rect x="54" y="54" width="140" height="140" rx="18" fill="url(#chip)" stroke="#2dd4bf" stroke-width="6"/>
+
+  <!-- memory cells: dim = memory, green = found values, pink = frozen -->
+  <g>
+    <rect x="72"  y="72"  width="22" height="22" rx="5" fill="#1f3b4d"/>
+    <rect x="102" y="72"  width="22" height="22" rx="5" fill="#34d399"/>
+    <rect x="132" y="72"  width="22" height="22" rx="5" fill="#1f3b4d"/>
+    <rect x="162" y="72"  width="14" height="22" rx="5" fill="#1f3b4d"/>
+    <rect x="72"  y="102" width="22" height="22" rx="5" fill="#1f3b4d"/>
+    <rect x="102" y="102" width="22" height="22" rx="5" fill="#1f3b4d"/>
+    <rect x="132" y="102" width="22" height="22" rx="5" fill="#f472b6"/>
+    <rect x="162" y="102" width="14" height="22" rx="5" fill="#1f3b4d"/>
+    <rect x="72"  y="132" width="22" height="22" rx="5" fill="#34d399"/>
+    <rect x="102" y="132" width="22" height="22" rx="5" fill="#1f3b4d"/>
+    <rect x="72"  y="162" width="22" height="14" rx="5" fill="#1f3b4d"/>
+  </g>
+
+  <!-- magnifier (scan) -->
+  <line x1="190" y1="190" x2="226" y2="226" stroke="#0b1f2e" stroke-width="30" stroke-linecap="round"/>
+  <line x1="190" y1="190" x2="226" y2="226" stroke="#fbbf24" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="160" cy="160" r="44" fill="#0b1f2e"/>
+  <circle cx="160" cy="160" r="36" fill="url(#lens)" stroke="#fbbf24" stroke-width="12"/>
+  <!-- the value under the lens -->
+  <rect x="146" y="146" width="28" height="28" rx="7" fill="#34d399"/>
+  <path d="M152 160h16M160 152v16" stroke="#0b1f2e" stroke-width="5" stroke-linecap="round"/>
+</svg>

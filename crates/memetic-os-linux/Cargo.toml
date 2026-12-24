@@ -1,0 +1,13 @@
+[package]
+name = "memetic-os-linux"
+description = "Linux backend for MeMetic (procfs, process_vm_readv, /proc/pid/mem)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[target.'cfg(target_os = "linux")'.dependencies]
+memetic-core.workspace = true
+libc.workspace = true
+
+[dev-dependencies]
+memetic-testtarget = { path = "../memetic-testtarget" }

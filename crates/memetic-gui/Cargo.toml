@@ -1,0 +1,18 @@
+[package]
+name = "memetic-gui"
+description = "MeMetic graphical front-end (egui), local or connected to an agent"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "memetic-gui"
+path = "src/main.rs"
+
+[dependencies]
+eframe = "0.37"
+rfd = "0.18"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+memetic-engine.workspace = true
+memetic-os-linux.workspace = true

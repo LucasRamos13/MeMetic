@@ -1,0 +1,44 @@
+//! Phosphor icon glyphs (MIT, assets/LICENSE-Phosphor.txt), embedded font.
+#![allow(dead_code)]
+
+pub const SEARCH: &str = "\u{e30c}";
+pub const CHEATS: &str = "\u{eadc}";
+pub const FROZEN: &str = "\u{e5aa}";
+pub const GAME: &str = "\u{e26e}";
+pub const CPU: &str = "\u{e610}";
+pub const POINTER: &str = "\u{e67c}";
+pub const CODE: &str = "\u{e1bc}";
+pub const TERMINAL: &str = "\u{eae8}";
+pub const SETTINGS: &str = "\u{e272}";
+pub const HISTORY: &str = "\u{e1a0}";
+pub const CONNECTED: &str = "\u{eb5a}";
+pub const PLUG: &str = "\u{e946}";
+pub const UP: &str = "\u{e08e}";
+pub const DOWN: &str = "\u{e03e}";
+pub const UPDOWN: &str = "\u{e098}";
+pub const EQUALS: &str = "\u{e21c}";
+pub const RESTART: &str = "\u{e038}";
+pub const REFRESH: &str = "\u{e036}";
+pub const CHECK: &str = "\u{e184}";
+pub const WARNING: &str = "\u{e4e0}";
+pub const ERROR: &str = "\u{e4e2}";
+pub const CLOSE: &str = "\u{e4f6}";
+pub const PLAY: &str = "\u{e3d0}";
+pub const EDIT: &str = "\u{e3b4}";
+pub const TRASH: &str = "\u{e4a6}";
+pub const STAR: &str = "\u{e46a}";
+pub const KEYBOARD: &str = "\u{e2d8}";
+pub const SAVE: &str = "\u{e248}";
+pub const OPEN: &str = "\u{e256}";
+pub const IMPORT: &str = "\u{e232}";
+pub const COPY: &str = "\u{e1ca}";
+pub const MENU: &str = "\u{e208}";
+pub const INFO: &str = "\u{e2ce}";
+pub const LIGHTNING: &str = "\u{e2de}";
+pub const LOCK: &str = "\u{e308}";
+pub const CARET: &str = "\u{e13a}";
+pub const SPARKLE: &str = "\u{e6a2}";
+pub const EYE: &str = "\u{e220}";
+pub const GLOBE: &str = "\u{e288}";
+pub const SHIELD: &str = "\u{e412}";
+pub const UNDO: &str = "\u{e038}";

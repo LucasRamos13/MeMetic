@@ -1,0 +1,15 @@
+[package]
+name = "memetic-binfmt"
+description = "ELF/PE parsing straight from process memory; module enumeration (native + Wine/Proton)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+memetic-core.workspace = true
+
+[dev-dependencies]
+memetic-testtarget = { path = "../memetic-testtarget" }
+
+[target.'cfg(target_os = "linux")'.dev-dependencies]
+memetic-os-linux.workspace = true

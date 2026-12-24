@@ -1,0 +1,18 @@
+[package]
+name = "memetic-ptr"
+description = "Pointer scanner: pointer maps and reverse search for static pointer chains"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+memetic-core.workspace = true
+memetic-table.workspace = true
+rayon.workspace = true
+
+[dev-dependencies]
+memetic-testtarget = { path = "../memetic-testtarget" }
+memetic-binfmt.workspace = true
+
+[target.'cfg(target_os = "linux")'.dev-dependencies]
+memetic-os-linux.workspace = true

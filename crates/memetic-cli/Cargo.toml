@@ -1,0 +1,26 @@
+[package]
+name = "memetic-cli"
+description = "Interactive command-line memory scanner/editor"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "memetic"
+path = "src/main.rs"
+
+[[bin]]
+name = "memetic-launch"
+path = "src/bin/memetic-launch.rs"
+
+[dependencies]
+rustyline = "19"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+memetic-engine.workspace = true
+memetic-os-linux.workspace = true
+libc.workspace = true
+
+[dev-dependencies]
+libc.workspace = true
+memetic-testtarget = { path = "../memetic-testtarget" }

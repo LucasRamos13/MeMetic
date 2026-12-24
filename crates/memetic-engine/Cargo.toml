@@ -1,0 +1,28 @@
+[package]
+name = "memetic-engine"
+description = "MeMetic session engine (attach, scan, table, freeze) behind a Request/Reply API, plus the agent socket server/client"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+memetic-core.workspace = true
+memetic-scan.workspace = true
+memetic-binfmt.workspace = true
+memetic-table.workspace = true
+memetic-ptr.workspace = true
+memetic-hotkeys.workspace = true
+memetic-aa.workspace = true
+memetic-engines.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+libc.workspace = true
+mlua.workspace = true
+iced-x86.workspace = true
+
+[target.'cfg(target_os = "linux")'.dependencies]
+memetic-os-linux.workspace = true
+
+[dev-dependencies]
+memetic-testtarget = { path = "../memetic-testtarget" }
+libc.workspace = true

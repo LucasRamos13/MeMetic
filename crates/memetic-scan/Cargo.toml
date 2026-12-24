@@ -1,0 +1,19 @@
+[package]
+name = "memetic-scan"
+description = "Memory scan engine for MeMetic (first/next scans, dense+sparse result storage)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+memetic-core.workspace = true
+rayon.workspace = true
+thiserror.workspace = true
+memmap2.workspace = true
+tempfile.workspace = true
+
+[dev-dependencies]
+memetic-testtarget = { path = "../memetic-testtarget" }
+
+[target.'cfg(target_os = "linux")'.dev-dependencies]
+memetic-os-linux.workspace = true

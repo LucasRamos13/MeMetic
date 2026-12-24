@@ -1,0 +1,9 @@
+[package]
+name = "memetic-testtarget"
+description = "Deterministic fake 'game' used as a scan/write target in tests"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
